@@ -2,6 +2,10 @@
 
 `tmp-proc` uses [PVP Versioning][1].
 
+## 0.8.0.1 -- 2026-12-04
+
+* Relax the upper version bounds of tls
+
 ## 0.8.0.0 -- 2026-10-18
 
 * Add rootless docker support: `Proc` gains `containerPort`, `uriOfRootless`,
