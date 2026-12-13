@@ -2,6 +2,10 @@
 
 `tmp-proc` uses [PVP Versioning][1].
 
+## 0.8.0.2 -- 2026-12-13
+
+* Relax the upper version bounds of tls
+
 ## 0.8.0.1 -- 2026-12-04
 
 * Relax the upper version bounds of tls
